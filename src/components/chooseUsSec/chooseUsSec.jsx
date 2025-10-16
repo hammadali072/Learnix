@@ -1,4 +1,5 @@
 import { progressBarData } from '../../Data';
+
 import SectionTitle from '../sectionTitle/sectionTitle';
 import TitleComponent from '../titleComponent/titleComponent';
 
@@ -29,7 +30,7 @@ const ChooseUsSec = () => {
                                         <TitleComponent size='large-bold' className='text-bodyColor'>{item.percent}</TitleComponent>
                                     </div>
                                     <div className="relative w-full h-2.5 bg-grey200 rounded-full">
-                                        <div className={`absolute h-1.5 bg-gradient rounded-full top-1/2 -translate-y-1/2 left-0.5`} style={{ width: `${item.percent}` }} />
+                                        <div className="absolute h-1.5 bg-gradient rounded-full top-1/2 -translate-y-1/2 left-0.5" style={{ width: `${item.percent}` }} />
                                     </div>
                                 </li>
                             ))}

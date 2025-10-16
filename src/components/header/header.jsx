@@ -1,5 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 
+import clsx from 'clsx'
+
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { menuData, socialData } from "../../Data";
 import { CaretDown, List, X, Plus } from "@phosphor-icons/react";
@@ -60,7 +62,7 @@ const Header = () => {
 
     return (
         <>
-            <div className={`fixed top-0 bottom-0 z-50 w-[400px] max-w-full h-screen bg-whiteShade origin-left duration-300 px-4 ${menuOpen ? "translate-x-0" : "-translate-x-full"}`} >
+            <div className={clsx("fixed top-0 bottom-0 z-50 w-[400px] max-w-full h-screen bg-whiteShade origin-left duration-300 px-4", menuOpen ? "translate-x-0" : "-translate-x-full")} >
                 <div className="flex justify-between items-center py-5">
                     <Link to='/'>
                         <img className="2xl:w-48 max-w-32 object-contain" src={brandLogoDark} alt='Brand LOGO' />
@@ -73,8 +75,8 @@ const Header = () => {
                             {item.dropdown ? (
                                 <>
                                     <button className="flex justify-between items-center gap-x-2 w-full cursor-pointer duration-500 group" onClick={() => toggleCollapse(index)}>
-                                        <TitleComponent size="base-semibold" className={`${item.dropdown.find(drop => drop.path === location.pathname) || openIndex === index ? "text-primary" : "text-black group-hover:text-primary"} duration-500`}>{item.title}</TitleComponent>
-                                        <Plus className={`${item.dropdown.find(drop => drop.path === location.pathname) || openIndex === index ? "text-primary" : "text-black group-hover:text-primary"} ${openIndex === index ? "rotate-[225deg]" : ""} duration-500`} size={16} weight="bold" />
+                                        <TitleComponent size="base-semibold" className={clsx(item.dropdown.find(drop => drop.path === location.pathname) || openIndex === index ? "text-primary" : "text-black group-hover:text-primary", "duration-500")}>{item.title}</TitleComponent>
+                                        <Plus className={clsx(item.dropdown.find(drop => drop.path === location.pathname) || openIndex === index ? "text-primary" : "text-black group-hover:text-primary".openIndex === index ? "rotate-[225deg]" : "", "duration-500")} size={16} weight="bold" />
                                     </button>
                                     <ul
                                         ref={(el) => (contentRefs.current[index] = el)}
@@ -85,14 +87,14 @@ const Header = () => {
                                         <div className="py-4 px-3">
                                             {item.dropdown.map((subItem, subIndex) => (
                                                 <li className="mb-2 last:mb-0" key={subIndex}>
-                                                    <Link className={`w-full h-full text-sm font-semibold ${location.pathname === subItem.path ? "text-primary" : "text-black duration-300 hover:text-primary"}`} to={subItem.path} onClick={toggleMenu}>{subItem.title}</Link>
+                                                    <Link className={clsx("size-full text-sm font-semibold", location.pathname === subItem.path ? "text-primary" : "text-black duration-300 hover:text-primary")} to={subItem.path} onClick={toggleMenu}>{subItem.title}</Link>
                                                 </li>
                                             ))}
                                         </div>
                                     </ul>
                                 </>
                             ) : (
-                                <Link className={`${location.pathname === item.path ? "text-primary" : "text-black hover:text-primary"} xl:text-lg text-base font-semibold duration-300`} to={item.path} onClick={toggleMenu}>
+                                <Link className={clsx(location.pathname === item.path ? "text-primary" : "text-black hover:text-primary", " xl:text-lg text-base font-semibold duration-300")} to={item.path} onClick={toggleMenu}>
                                     {item.title}
                                 </Link>
                             )}
@@ -109,32 +111,32 @@ const Header = () => {
                 </div>
             </div>
 
-            <header ref={headerRef} className={`${location.pathname !== "/homepage2" ? "absolute w-full" : "relative"} top-0 left-0 z-10 duration-300`}>
+            <header ref={headerRef} className={clsx(location.pathname !== "/homepage2" ? "absolute w-full" : "relative", "top-0 left-0 z-10 duration-300")}>
                 <div className="container">
                     <div className="flex justify-between items-center py-5">
                         <Link to='/'>
                             <img className="2xl:w-48 w-32 object-contain" src={location.pathname === '/homepage3' ? brandLogoLight : brandLogoDark} alt='Brand LOGO' />
                         </Link>
-                        <List className={`lg:hidden cursor-pointer text-2xl ${homepage3MenuColor} duration-300 hover:text-primary`} weight="bold" onClick={toggleMenu} />
+                        <List className={clsx("lg:hidden cursor-pointer text-2xl", homepage3MenuColor, "duration-300 hover:text-primary")} weight="bold" onClick={toggleMenu} />
                         <ul className="hidden lg:flex items-center xl:gap-x-10 gap-x-7">
                             {menuData.map((item, index) => (
                                 <li className="relative py-4 group" key={index}>
                                     {item.dropdown ? (
                                         <>
                                             <div className="flex items-center gap-x-2 cursor-pointer group">
-                                                <p className={`xl:text-lg text-base font-semibold ${item.dropdown.find(drop => drop.path === location.pathname) ? "text-primary" : `${homepage3MenuColor} duration-300 group-hover:text-primary`}`}>{item.title}</p>
-                                                <CaretDown className={`${item.dropdown.find(drop => drop.path === location.pathname) ? "text-primary" : `${homepage3MenuColor} duration-300 group-hover:text-primary`}`} size={16} weight="bold" />
+                                                <p className={clsx("xl:text-lg text-base font-semibold", item.dropdown.find(drop => drop.path === location.pathname) ? "text-primary" : homepage3MenuColor, "duration-300 group-hover:text-primary")}>{item.title}</p>
+                                                <CaretDown className={clsx(item.dropdown.find(drop => drop.path === location.pathname) ? "text-primary" : homepage3MenuColor, "duration-300 group-hover:text-primary")} size={16} weight="bold" />
                                             </div>
                                             <ul className="absolute z-10 top-24 left-0 w-60 bg-white shadow-dropdownShadow rounded-4 opacity-0 invisible duration-300 group-hover:top-14 group-hover:opacity-100 group-hover:visible">
                                                 {item.dropdown.map((subItem, subIndex) => (
                                                     <li className="border-b-2 border-dashed border-greyShade last:border-b-0" key={subIndex}>
-                                                        <Link className={`w-full h-full p-3.5 xl:text-base text-sm font-semibold ${location.pathname === subItem.path ? "text-primary" : "text-black duration-300 hover:text-primary"}`} to={subItem.path}>{subItem.title}</Link>
+                                                        <Link className={clsx("size-full p-3.5 xl:text-base text-sm font-semibold", location.pathname === subItem.path ? "text-primary" : "text-black duration-300 hover:text-primary")} to={subItem.path}>{subItem.title}</Link>
                                                     </li>
                                                 ))}
                                             </ul>
                                         </>
                                     ) : (
-                                        <Link className={`${homepage3MenuColor} xl:text-lg text-base font-semibold ${location.pathname === item.path ? "text-primary" : " duration-300 hover:text-primary"}`} to={item.path}>
+                                        <Link className={clsx(homepage3MenuColor, "xl:text-lg text-base font-semibold", location.pathname === item.path ? "text-primary" : " duration-300 hover:text-primary")} to={item.path}>
                                             {item.title}
                                         </Link>
                                     )}
@@ -142,7 +144,7 @@ const Header = () => {
                             ))}
                         </ul>
                         <div className="hidden lg:block">
-                            <ThemeButton variant="solid" theme={`${location.pathname === "/homepage3" ? "primary2" : "primary"}`} text="Start Free Trial" onClick={handleClick} />
+                            <ThemeButton variant="solid" theme={clsx(location.pathname === "/homepage3" ? "primary2" : "primary")} text="Start Free Trial" onClick={handleClick} />
                         </div>
                     </div>
                 </div>

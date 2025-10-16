@@ -1,4 +1,6 @@
+import clsx from 'clsx'
 import { Link, useLocation } from 'react-router-dom'
+
 import TitleComponent from '../titleComponent/titleComponent';
 
 import adminSvg from '../../assets/admin.svg';
@@ -8,7 +10,7 @@ const BlogCard2 = ({ data, className }) => {
     const location = useLocation();
 
     return (
-        <div className={`bg-white rounded-xl shadow-boxShadow ${className}`}>
+        <div className={clsx("bg-white rounded-xl shadow-boxShadow", className)}>
             <div className="relative">
                 <Link to={`/blog-detail/${data.id}`} className="w-full overflow-hidden rounded-tl-xl rounded-tr-xl duration-300 group">
                     <img className="w-full duration-300 group-hover:scale-110" src={data.blogImg} alt="" />
@@ -21,18 +23,18 @@ const BlogCard2 = ({ data, className }) => {
                 <ul className="flex items-center gap-10">
                     <li className="flex items-center gap-2">
                         <div className="flex justify-center items-center w-5 h-5">
-                            <img className="w-full h-full" src={adminSvg} alt="" />
+                            <img className="size-full" src={adminSvg} alt="" />
                         </div>
                         <Link to="#" className="text-bodyColor md:text-base text-sm font-medium duration-300 hover:text-primary">{data.user}</Link>
                     </li>
                     <li className="flex items-center gap-2">
                         <div className="lex justify-center items-center w-5 h-5">
-                            <img className="w-full h-full" src={calendar2} alt="" />
+                            <img className="size-full" src={calendar2} alt="" />
                         </div>
                         <TitleComponent size='small-medium' className="text-bodyColor md:text-base">{data.datePosted}</TitleComponent>
                     </li>
                 </ul>
-                <Link to={`/blog-detail/${data.id}`} className={`my-5 text-black ${(location.pathname === "/blog-standard" || location.pathname === "/category") ? "2xl:text-4xl xl:text-3xl md:text-2xl text-xl" : "xl:text-2xl text-lg"} leading-normal font-bold duration-300 hover:text-primary`}>{data.heading}</Link>
+                <Link to={`/blog-detail/${data.id}`} className={clsx("my-5 text-black", (location.pathname === "/blog-standard" || location.pathname === "/category") ? "2xl:text-4xl xl:text-3xl md:text-2xl text-xl" : "xl:text-2xl text-lg", "leading-normal font-bold duration-300 hover:text-primary")}>{data.heading}</Link>
                 {
                     (location.pathname === "/blog-standard" || location.pathname === "/category") &&
                     <TitleComponent size='base-medium' className="mb-4 text-bodyColor">{data.desc}</TitleComponent>

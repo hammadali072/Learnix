@@ -69,8 +69,8 @@ const getParagraphClasses = (size) => {
 
 const TitleComponent = ({ type = 'p', size = 'base', children, className = '' }) => {
   const finalClass = clsx(
-    type !== 'p' ? getHeadingClasses(type) : getParagraphClasses(size),
-    className
+    className,
+    type !== 'p' ? getHeadingClasses(type) : getParagraphClasses(size)
   )
 
   const Tag = type
@@ -81,11 +81,11 @@ const TitleComponent = ({ type = 'p', size = 'base', children, className = '' })
 TitleComponent.propTypes = {
   type: PropTypes.oneOf(['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p']),
   size: PropTypes.oneOf([
-    'extra-small-normal', 'extra-small-medium', 'extra-small-semibold', 'extra-small-bold',
-    'small-normal', 'small-medium', 'small-semibold', 'small-bold',
-    'base-normal', 'base-medium', 'base-semibold', 'base-bold',
-    'large-normal', 'large-medium', 'large-semibold', 'large-bold',
-    'extra-large-normal', 'extra-large-medium', 'extra-large-semibold', 'extra-large-bold'
+    'extra-small', 'extra-small-medium', 'extra-small-semibold', 'extra-small-bold',
+    'small', 'small-medium', 'small-semibold', 'small-bold',
+    'base', 'base-medium', 'base-semibold', 'base-bold',
+    'large', 'large-medium', 'large-semibold', 'large-bold',
+    'extra-large', 'extra-large-medium', 'extra-large-semibold', 'extra-large-bold'
   ]),
   className: PropTypes.string,
   children: PropTypes.node.isRequired,

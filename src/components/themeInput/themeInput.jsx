@@ -1,5 +1,7 @@
 import React from "react";
+import clsx from 'clsx'
 import { EnvelopeSimple } from "@phosphor-icons/react";
+
 import ThemeButton from "../themeButton/themeButton";
 
 const ThemeInput = ({
@@ -14,9 +16,9 @@ const ThemeInput = ({
 }) => {
     const inputPadding = buttonText ? "md:px-8 md:pr-52 md:py-7 p-5" : "sm:py-5 px-4 py-3"
     return (
-        <div className={`relative ${className}`}>
+        <div className={clsx("relative", className)}>
             <input
-                className={`lg:h-full md:h-16 h-14 w-full border-none outline-none bg-whiteShade rounded ${inputPadding} text-base leading-normal text-bodyColor font-medium`}
+                className={clsx("lg:h-full md:h-16 h-14 w-full border-none outline-none bg-whiteShade rounded", inputPadding, "text-base leading-normal text-bodyColor font-medium")}
                 type={type}
                 name={name}
                 id={id}

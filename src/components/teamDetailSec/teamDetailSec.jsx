@@ -47,19 +47,19 @@ const TeamDetailSec = () => {
                             <TitleComponent size='base-medium' className="xl:mt-5 xl:mb-10 my-5 text-bodyColor">Professor & Chair of Department of Computer Science at University the where been since 1994. vulput for the pellentesque commodo.</TitleComponent>
                             <ul className="flex flex-col xl:gap-8 gap-5">
                                 <li className="grid grid-cols-[auto_1fr] items-center gap-4">
-                                    <div className="flex justify-center items-center w-8 h-8 bg-secondary rounded">
+                                    <div className="flex justify-center items-center size-8 bg-secondary rounded">
                                         <EnvelopeSimple className="text-whiteShade" weight='bold' size={14} />
                                     </div>
                                     <Link to="mailto:support.learnix@email.com" className="text-bodyColor text-base font-semibold duration-300 hover:text-primary">support.learnix@email.com</Link>
                                 </li>
                                 <li className="grid grid-cols-[auto_1fr] items-center gap-4">
-                                    <div className="flex justify-center items-center w-8 h-8 bg-secondary rounded">
+                                    <div className="flex justify-center items-center size-8 bg-secondary rounded">
                                         <PhoneCall className="text-whiteShade" weight='fill' size={14} />
                                     </div>
                                     <Link to="#" className="text-bodyColor text-base font-semibold duration-300 hover:text-primary">+1 234 5678 900</Link>
                                 </li>
                                 <li className="grid grid-cols-[auto_1fr] items-center gap-4">
-                                    <div className="flex justify-center items-center w-8 h-8 bg-secondary rounded">
+                                    <div className="flex justify-center items-center size-8 bg-secondary rounded">
                                         <MapPin className="text-whiteShade" weight='fill' size={14} />
                                     </div>
                                     <TitleComponent size='base-semibold' className="text-bodyColor">6/2, Stavello Hall, Sydney</TitleComponent>
@@ -71,7 +71,7 @@ const TeamDetailSec = () => {
                                     {socialData2.map((item, index) => (
                                         <li key={index}>
                                             <Link to={item.path}>
-                                                <img className="lg:w-10 lg:h-10 sm:w-12 sm:h-12 w-10 h-10 rounded object-cover" src={item.icon} alt="" />
+                                                <img className="lg:size-10 sm:size-12 size-10 rounded object-cover" src={item.icon} alt="" />
                                             </Link>
                                         </li>
                                     ))}
@@ -87,7 +87,7 @@ const TeamDetailSec = () => {
                         <div className="flex 2xl:gap-x-16 gap-x-6 gap-y-14 3xl:justify-between justify-center lg:flex-nowrap flex-wrap sm:flex-row flex-col mt-[76px] mb-14">
                             <div className="md:w-1/3 relative duration-300 group hover:-translate-y-2.5">
                                 <div className="absolute left-1/2 -translate-x-1/2 -top-10">
-                                    <img className="xl:w-20 xl:h-20 w-16 h-16 object-cover" src={rate1Svg} alt="" />
+                                    <img className="xl:size-20 size-16 object-cover" src={rate1Svg} alt="" />
                                 </div>
                                 <div className="bg-whiteShade shadow-boxShadow rounded-lg xl:pt-14 xl:px-6 xl:pb-6 pt-11 px-5 pb-5 text-center">
                                     <h3 className="text-black 2xl:text-4xl xl:text-3xl text-2xl font-bold">45+</h3>
@@ -96,7 +96,7 @@ const TeamDetailSec = () => {
                             </div>
                             <div className="md:w-1/3 relative duration-300 group hover:-translate-y-2.5">
                                 <div className="absolute left-1/2 -translate-x-1/2 -top-10">
-                                    <img className="xl:w-20 xl:h-20 w-16 h-16 object-cover" src={rate2Svg} alt="" />
+                                    <img className="xl:size-20 size-16 object-cover" src={rate2Svg} alt="" />
                                 </div>
                                 <div className="bg-whiteShade shadow-boxShadow rounded-lg xl:pt-14 xl:px-6 xl:pb-6 pt-11 px-5 pb-5 text-center">
                                     <h3 className="text-black 2xl:text-4xl xl:text-3xl text-2xl font-bold">24+</h3>
@@ -105,7 +105,7 @@ const TeamDetailSec = () => {
                             </div>
                             <div className="md:w-1/3 sm:w-1/2 relative duration-300 group hover:-translate-y-2.5">
                                 <div className="absolute left-1/2 -translate-x-1/2 -top-10">
-                                    <img className="xl:w-20 xl:h-20 w-16 h-16 object-cover" src={rate3Svg} alt="" />
+                                    <img className="xl:size-20 size-16 object-cover" src={rate3Svg} alt="" />
                                 </div>
                                 <div className="bg-whiteShade shadow-boxShadow rounded-lg xl:pt-14 xl:px-6 xl:pb-6 pt-11 px-5 pb-5 text-center">
                                     <h3 className="text-black 2xl:text-4xl xl:text-3xl text-2xl font-bold">8+</h3>

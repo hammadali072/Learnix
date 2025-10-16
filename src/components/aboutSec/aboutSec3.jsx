@@ -29,7 +29,7 @@ const AboutSec3 = () => {
                         <TitleComponent size='base-medium' className='xl:my-10 md:my-7 my-6 xl:text-lg text-greyShade2'>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make</TitleComponent>
                         <div className="relative overflow-hidden bg-grey100 grid sm:grid-cols-[auto_1fr] items-center lg:gap-7 gap-4 sm:py-5 sm:px-10 p-5 rounded-lg duration-300 before:content-[''] before:absolute before:top-0 before:left-0 before:bg-primary lg:before:w-1/6 sm:before:w-1/12 before:w-0 before:h-full before:duration-300 group hover:before:w-full">
                             <div className="relative z-[2]">
-                                <img className="md:w-24 md:h-24 w-[70px] h-[70px] object-contain border-2 border-solid border-whiteShade rounded-full" src={learnIcon} alt="" />
+                                <img className="md:size-24 size-[70px] object-contain border-2 border-solid border-whiteShade rounded-full" src={learnIcon} alt="" />
                             </div>
                             <div className="relative z-[2]">
                                 <TitleComponent type='h4' className='xl:text-2xl md:text-xl text-lg text-black mb-2.5 duration-300 group-hover:text-white'>Easy Learning</TitleComponent>

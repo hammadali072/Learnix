@@ -1,5 +1,6 @@
 import React from "react";
 
+import clsx from 'clsx'
 import { ArrowRight } from "@phosphor-icons/react";
 
 const themeStyles = {
@@ -53,9 +54,9 @@ const ThemeButton = ({ variant = "solid", theme = "dark", text = "Click Me", onC
             {variant === "solid" && (
                 <button
                     onClick={onClick}
-                    className={`relative group overflow-hidden flex justify-center items-center font-semibold 2xl:px-8 2xl:py-4 px-5 py-2.5 2xl:text-lg rounded duration-300 ${styles.solid} ${className}`}
+                    className={clsx("relative group overflow-hidden flex justify-center items-center font-semibold 2xl:px-8 2xl:py-4 px-5 py-2.5 2xl:text-lg rounded duration-300", styles.solid, className)}
                 >
-                    <span className={`absolute top-1/2 left-1/2 w-[110%] h-[110%] -translate-x-1/2 -translate-y-1/2 scale-x-0 group-hover:scale-x-100 duration-500 origin-left rounded ${styles.afterStyle}`}></span>
+                    <span className={clsx("absolute top-1/2 left-1/2 w-[110%] h-[110%] -translate-x-1/2 -translate-y-1/2 scale-x-0 group-hover:scale-x-100 duration-500 origin-left rounded", styles.afterStyle)} />
                     {
                         displayArrow ?
                             <span className="z-10 flex items-center gap-2">
@@ -73,13 +74,13 @@ const ThemeButton = ({ variant = "solid", theme = "dark", text = "Click Me", onC
             {variant === "split" && (
                 <button
                     onClick={onClick}
-                    className={`relative group overflow-hidden flex justify-center items-center pl-[80px] pr-[10px] 2xl:pl-[100px] 2xl:pr-[30px] font-semibold 2xl:px-8 2xl:py-4 px-5 py-2.5 2xl:text-lg rounded duration-300 group border border-bodyColor ${styles.border}`}
+                    className={clsx("relative group overflow-hidden flex justify-center items-center pl-[80px] pr-[10px] 2xl:pl-[100px] 2xl:pr-[30px] font-semibold 2xl:px-8 2xl:py-4 px-5 py-2.5 2xl:text-lg rounded duration-300 group border border-bodyColor", styles.border)}
                 >
-                    <span className={`absolute z-[1] top-1/2 left-1/2 w-[110%] h-[110%] -translate-x-1/2 -translate-y-1/2 scale-x-0 group-hover:scale-x-100 duration-500 origin-left rounded ${styles.afterStyle}`}></span>
-                    <span className={`absolute h-[110%] top-1/2 left-0 -translate-y-1/2 z-[10] p-5 flex items-center justify-center duration-300 ${styles.splitIcon}`}>
+                    <span className={clsx("absolute z-[1] top-1/2 left-1/2 w-[110%] h-[110%] -translate-x-1/2 -translate-y-1/2 scale-x-0 group-hover:scale-x-100 duration-500 origin-left rounded", styles.afterStyle)} />
+                    <span className={clsx("absolute h-[110%] top-1/2 left-0 -translate-y-1/2 z-[10] p-5 flex items-center justify-center duration-300", styles.splitIcon)}>
                         <ArrowRight className="" size={24} weight="bold" />
                     </span>
-                    <span className={`relative z-[10] text-lg font-semibold 2xl:text-lg xs:text-base duration-300 ${styles.splitText}`}>
+                    <span className={clsx("relative z-[10] text-lg font-semibold 2xl:text-lg xs:text-base duration-300", styles.splitText)}>
                         {text}
                     </span>
                 </button>

@@ -32,7 +32,7 @@ const AboutSec2 = () => {
                                 <ul className="flex flex-col gap-4">
                                     {awardData.map((item, index) => (
                                         <li className="flex items-center gap-4" key={index}>
-                                            <img className="w-5 h-5 object-contain" src={item.icon} alt="" />
+                                            <img className="size-5 object-contain" src={item.icon} alt="" />
                                             <h6 className='text-black xl:text-lg text-base leading-normal font-semibold'>{item.text}</h6>
                                         </li>
                                     ))}

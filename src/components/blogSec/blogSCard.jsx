@@ -5,7 +5,7 @@ const BlogSCard = ({ data }) => {
     return (
         <div className="grid sm:grid-cols-[auto_1fr] gap-5 2xl:p-8 sm:p-6 p-4 border-b-3 border-b-solid border-b-transparent bg-whiteShade rounded-lg shadow-boxShadow duration-500 group hover:border-primary hover:shadow-boxShadow2">
             <Link to={`/blog-detail/${data.id}`} className="rounded-lg overflow-hidden">
-                <img className="xl:w-48 xl:h-48 w-36 h-36 transform duration-500 group-hover:scale-110" src={data.blogImg} alt="" />
+                <img className="xl:size-48 size-36 duration-500 group-hover:scale-110" src={data.blogImg} alt="" />
             </Link>
             <div>
                 <div className="flex justify-between items-center">

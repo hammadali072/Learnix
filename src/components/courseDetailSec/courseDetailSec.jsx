@@ -56,7 +56,7 @@ const CourseDetailSec = () => {
                         <TitleComponent type='h2' className="text-black !leading-snug">{courseDetail?.heading ? courseDetail.heading : "UI/UX Design and Graphics Learning Bootcamp 2024"}</TitleComponent>
                         <div className="flex justify-between items-center gap-5 flex-wrap mt-6">
                             <div className="flex items-center gap-4">
-                                <img className="w-11 h-11 border-4 border-solid border-white rounded-sm shadow-boxShadow" src={courseDetail?.instructorImg ? courseDetail.instructorImg : profileImg} alt="" />
+                                <img className="size-11 border-4 border-solid border-white rounded-sm shadow-boxShadow" src={courseDetail?.instructorImg ? courseDetail.instructorImg : profileImg} alt="" />
                                 <TitleComponent size='base-medium' className="text-secondary">Trainer: <span className="text-black">{courseDetail?.instructorName ? courseDetail.instructorName : "Natasha Nahid"}</span></TitleComponent>
                             </div>
                             <div>
@@ -97,7 +97,7 @@ const CourseDetailSec = () => {
                                     {socialData2.map((item, index) => (
                                         <li key={index}>
                                             <Link to={item.path}>
-                                                <img className="xl:w-10 xl:h-10 lg:w-9 lg:h-9 w-10 h-10 object-cover rounded-sm duration-300 hover:-translate-y-2.5" src={item.icon} alt="" />
+                                                <img className="xl:size-10 lg:size-9 size-10 object-cover rounded-sm duration-300 hover:-translate-y-2.5" src={item.icon} alt="" />
                                             </Link>
                                         </li>
                                     ))}
@@ -109,7 +109,7 @@ const CourseDetailSec = () => {
                             <ul className="flex flex-col gap-6 mt-6">
                                 {relatedCoursesData.map((item, index) => (
                                     <li key={index} className="grid grid-cols-[auto_1fr] items-center gap-5 pb-6 border-b last:border-b-0 border-b-solid border-b-whiteShade200">
-                                        <img className="w-20 h-20 object-cover rounded" src={item.img} alt="" />
+                                        <img className="size-20 object-cover rounded" src={item.img} alt="" />
                                         <div>
                                             <ul className="flex items-center gap-0.5">
                                                 {[...Array(5)].map((_, i) => (

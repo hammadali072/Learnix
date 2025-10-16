@@ -28,7 +28,7 @@ const ContactSec = () => {
                                     </div>
                                     <div>
                                         <TitleComponent size='large-semibold' className="text-black mb-1">Email-Us :</TitleComponent>
-                                        <Link to="mailto:zainmateen259@gmail.com" className="text-bodyColor sm:text-base text-sm font-medium duration-300 hover:text-primary">learnix@gmail.com</Link>
+                                        <Link to="mailto:learnix@gmail.com" className="text-bodyColor sm:text-base text-sm font-medium duration-300 hover:text-primary">learnix@gmail.com</Link>
                                     </div>
                                 </li>
                                 <li className="grid grid-cols-[auto_1fr] items-center gap-5">
@@ -37,7 +37,7 @@ const ContactSec = () => {
                                     </div>
                                     <div>
                                         <TitleComponent size='large-semibold' className="text-black mb-1">Call Us :</TitleComponent>
-                                        <Link to="/" className="text-bodyColor sm:text-base text-sm font-medium duration-300 hover:text-primary">+123 456 8900</Link>
+                                        <Link to="tel:+1234568900" className="text-bodyColor sm:text-base text-sm font-medium duration-300 hover:text-primary">+123 456 8900</Link>
                                     </div>
                                 </li>
                                 <li className="grid grid-cols-[auto_1fr] items-center gap-5">
@@ -55,14 +55,14 @@ const ContactSec = () => {
                             <div className="flex flex-col gap-6 xl:p-7 p-5 bg-white rounded-lg shadow-boxShadow">
                                 <div className="grid md:grid-cols-2 gap-5">
                                     <div className="w-full">
-                                        <FormInput name={"Name"} type={"text"} placeholder={"Name*"} className="xl:text-base text-sm" />
+                                        <FormInput name="Name" type="text" placeholder="Name*" className="xl:text-base text-sm" />
                                     </div>
                                     <div className="w-full">
-                                        <FormInput name={"Email"} type={"email"} placeholder={"Email*"} className="xl:text-base text-sm" />
+                                        <FormInput name="Email" type="email" placeholder="Email*" className="xl:text-base text-sm" />
                                     </div>
                                 </div>
                                 <div className="w-full">
-                                    <FormInput name={"Email"} type={"url"} placeholder={"Website Address*"} className="xl:text-base text-sm" />
+                                    <FormInput name="Url" type="url" placeholder="Website Address*" className="xl:text-base text-sm" />
                                 </div>
                                 <textarea className="w-full h-[200px] bg-grey100 text-greyShade text-base font-medium leading-normal p-5 rounded border-none outline-none resize-y" placeholder="Your Message*"></textarea>
                                 <div className="flex">

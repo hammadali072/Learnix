@@ -54,15 +54,15 @@ const BlogDetailSec = () => {
                                         <TitleComponent size='base-medium' className="text-bodyColor">{blogDetail?.user ? blogDetail.user : "Learnix"}</TitleComponent>
                                     </li>
                                     <li className="flex items-center gap-2">
-                                        <img className="icon" src={calendarSvg} alt="" />
+                                        <img src={calendarSvg} alt="icon" />
                                         <TitleComponent className="text-bodyColor">{blogDetail?.datePosted ? blogDetail.datePosted : "27 Feb, 24"}</TitleComponent>
                                     </li>
                                     <li className="flex items-center gap-2">
-                                        <img className="icon" src={circleSvg} alt="" />
+                                        <img src={circleSvg} alt="icon" />
                                         <TitleComponent size='base-medium' className="text-bodyColor">3 Min Read</TitleComponent>
                                     </li>
                                     <li className="flex items-center gap-2">
-                                        <img className="icon" src={commentsSvg} alt="" />
+                                        <img src={commentsSvg} alt="icon" />
                                         <TitleComponent size='base-medium' className="text-bodyColor">{blogDetail?.comment ? blogDetail.comment + " Comments" : "02 Comments"}</TitleComponent>
                                     </li>
                                 </ul>
@@ -72,7 +72,7 @@ const BlogDetailSec = () => {
                                     <img src={quoteSvg} alt="" />
                                     <TitleComponent size='large-medium' className="mt-5 mb-6 text-whiteShade">“ Education is one of the most powerful aspects of life. Education and learning allow us to make sense of the world around us, the world inside of us, and where we fit within the world.”</TitleComponent>
                                     <TitleComponent type='h4' className="relative pl-16 text-whiteShade after:content-[''] after:absolute after:top-1/2 after:left-0 after:-translate-y-1/2 after:w-12 after:h-1 after:bg-whiteShade !font-medium">Rosalina D. Jackson</TitleComponent>
-                                    <div className="shape_otr">
+                                    <div>
                                         <img className="absolute right-9 bottom-6 right animate-rotateMe lg:block hidden" src={quoteShapeSvg} alt="" />
                                     </div>
                                 </div>
@@ -103,7 +103,7 @@ const BlogDetailSec = () => {
                                         <ul className="flex items-center gap-2.5">
                                             {socialData2.map((item, index) => (
                                                 <Link key={index} to={item.path} className="group">
-                                                    <img className="w-8 h-8 rounded object-cover duration-300 group-hover:-translate-y-2.5" src={item.icon} alt="" />
+                                                    <img className="size-8 rounded object-cover duration-300 group-hover:-translate-y-2.5" src={item.icon} alt="" />
                                                 </Link>
                                             ))}
                                         </ul>
@@ -112,7 +112,7 @@ const BlogDetailSec = () => {
                                 <div className="grid md:grid-cols-2 gap-5 mt-9">
                                     <div className="grid grid-cols-[auto_1fr] items-center gap-4 p-5 rounded-lg bg-whiteShade">
                                         <div className="flex">
-                                            <img className="w-20 h-20 rounded object-cover" src={blogImg29} alt="" />
+                                            <img className="size-20 rounded object-cover" src={blogImg29} alt="" />
                                         </div>
                                         <div>
                                             <TitleComponent size='small-medium' className="text-primary xl:text-base">Prev Post</TitleComponent>
@@ -125,7 +125,7 @@ const BlogDetailSec = () => {
                                             <TitleComponent size='small-semibold' className="text-black mt-1.5 xl:text-lg">How Technology Can Help You Stay Healthy</TitleComponent>
                                         </div>
                                         <div className="md:order-1 flex justify-end">
-                                            <img className="w-20 h-20 rounded object-cover" src={blogImg30} alt="" />
+                                            <img className="size-20 rounded object-cover" src={blogImg30} alt="" />
                                         </div>
                                     </div>
                                 </div>

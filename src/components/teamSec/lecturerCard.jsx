@@ -14,7 +14,7 @@ const LecturerCard = ({ data }) => {
                 <ul className="flex justify-center items-center gap-5">
                     {socialData.slice(0, 3).map((item, index) => (
                         <li key={index}>
-                            <Link to={item.path} className="flex justify-center items-center w-9 h-9 bg-primary rounded-full duration-300 group hover:bg-black">
+                            <Link to={item.path} className="flex justify-center items-center size-9 bg-primary rounded-full duration-300 group hover:bg-black">
                                 <item.icon className='text-xl text-whiteShade duration-300' size={20} />
                             </Link>
                         </li>

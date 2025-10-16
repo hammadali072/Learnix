@@ -1,4 +1,5 @@
 import React from "react";
+import clsx from 'clsx'
 
 import TitleComponent from "../titleComponent/titleComponent";
 import underlineSvg from "../../assets/title-shape.svg";
@@ -7,10 +8,10 @@ const SectionTitle = ({ subtitle, title, remainingTitle, highlightedText, headin
     const HeadingTag = headingLevel;
 
     return (
-        <div className={`${className}`}>
+        <div className={className}>
             <TitleComponent type="p" size="large-bold" className="inline-block bg-gradient bg-clip-text text-transparent text-base md:text-lg">{subtitle}</TitleComponent>
 
-            <TitleComponent type={HeadingTag} className={`mt-3 ${headingColor ? headingColor : "text-black"} ${HeadingTag === 'h1' ? 'xl:!leading-[5.7rem]' : 'lg:!leading-[3.2rem]'}`}>
+            <TitleComponent type={HeadingTag} className={clsx("mt-3", headingColor ? headingColor : "text-black", HeadingTag === 'h1' ? 'xl:!leading-[5.7rem]' : 'lg:!leading-[3.2rem]')}>
                 {title}{" "}
                 {highlightedText && (
                     <span className="relative inline-block bg-gradient bg-clip-text text-transparent mr-2">

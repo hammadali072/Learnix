@@ -16,7 +16,7 @@ const BlogSidebar = () => {
                 <ul className="flex flex-col gap-8 mt-5">
                     {recentBlogData.map((item, index) => (
                         <li key={index} className="grid 2xs:grid-cols-[auto_1fr] gap-4 items-center pb-8 last:pb-0 last:border-b-0 border-b border-solid border-greyLight">
-                            <Link to={item.path} className="img_inr">
+                            <Link to={item.path}>
                                 <img className="w-20 h-[86px] object-cover rounded" src={item.img} alt="" />
                             </Link>
                             <div className="flex flex-col">
@@ -42,7 +42,7 @@ const BlogSidebar = () => {
                         <Link key={index} to="#" className="relative before:content-[''] before:absolute before:w-full before:h-full before:bg-black before:invisible before:opacity-0 before:rounded before:duration-300 duration-300 group hover:-translate-y-2.5 hover:before:visible hover:before:opacity-30">
                             <img className="w-full h-[90px] rounded object-cover" src={item.image} alt="" />
                             <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 invisible opacity-0 duration-300 group-hover:visible group-hover:opacity-90">
-                                <img className="w-7 h-7 object-contain" src={instagramIcon} alt="" />
+                                <img className="size-7 object-contain" src={instagramIcon} alt="" />
                             </div>
                         </Link>
                     ))}

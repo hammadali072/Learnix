@@ -1,6 +1,9 @@
+import clsx from 'clsx'
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowUp } from '@phosphor-icons/react';
+
 import { footerNavigationData, socialData, copyrightMenuData } from '../../Data';
+
 import TitleComponent from '../titleComponent/titleComponent';
 
 import brandLogoLight from '../../assets/brand-logo-light-2.svg';
@@ -22,14 +25,14 @@ const Footer = () => {
     }
     return (
         <>
-            <footer className={`relative lg:pt-32 md:pt-[90px] pt-[70px] lg:pb-28 md:pb-[75px] pb-12 ${location.pathname === '/homepage2' ? 'bg-white' : 'bg-darkBlue2'}`}>
+            <footer className={clsx("relative lg:pt-32 md:pt-[90px] pt-[70px] lg:pb-28 md:pb-[75px] pb-12", location.pathname === '/homepage2' ? 'bg-white' : 'bg-darkBlue2')}>
                 <div className="container">
                     <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-6 content-start">
                         <div className="lg:col-span-1 md:col-span-2">
                             <Link to="/" className="flex">
                                 <img className="2xl:w-48 w-40 object-contain" src={`${location.pathname === '/homepage2' ? brandLogoDark : brandLogoLight}`} alt="Brand Logo" />
                             </Link>
-                            <TitleComponent size="large-medium" className={`2xl:mt-6 mt-5 mb-4 ${location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70'}`}>Lorem ipsum amet, consectetur adipiscing elit. Suspendis varius enim eros elementum tristique. Duis cursus.</TitleComponent>
+                            <TitleComponent size="large-medium" className={clsx("2xl:mt-6 mt-5 mb-4", location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70')}>Lorem ipsum amet, consectetur adipiscing elit. Suspendis varius enim eros elementum tristique. Duis cursus.</TitleComponent>
                             <Link to="mailto:support.learnix@email.com" className="text-primary underline xl:text-lg text-base font-medium">support.learnix@email.com</Link>
                             <ul className="flex items-center 2xl:gap-4 gap-5 2xl:mt-7 mt-5">
                                 {socialData.map((item, index) => (
@@ -44,11 +47,11 @@ const Footer = () => {
                         <div className='grid sm:grid-cols-2 gap-6'>
                             {footerNavigationData.map((item, index) => (
                                 <div key={index}>
-                                    <TitleComponent type='h4' className={`${location.pathname === '/homepage2' ? 'text-black' : 'text-white'}`}>{item.heading}</TitleComponent>
+                                    <TitleComponent type='h4' className={clsx(location.pathname === '/homepage2' ? 'text-black' : 'text-white')}>{item.heading}</TitleComponent>
                                     <ul className="flex 2xl:gap-y-5 gap-y-3 flex-col 2xl:mt-10 mt-5">
                                         {item.menu.map((menuItem, subIndex) => (
                                             <li key={subIndex}>
-                                                <Link to={menuItem.path} className={`inline-block 2xl:text-lg xs:text-base font-bold duration-300 hover:text-primary ${location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70'}`}>{menuItem.title}</Link>
+                                                <Link to={menuItem.path} className={clsx("inline-block 2xl:text-lg xs:text-base font-bold duration-300 hover:text-primary", location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70')}>{menuItem.title}</Link>
                                             </li>
                                         ))}
                                     </ul>
@@ -56,8 +59,8 @@ const Footer = () => {
                             ))}
                         </div>
                         <div>
-                            <TitleComponent type='h4' className={`${location.pathname === '/homepage2' ? 'text-black' : 'text-white'}`}>Install Our App</TitleComponent>
-                            <TitleComponent size="large-bold" className={`2xl:mt-10 mt-5 mb-7 ${location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70'}`}>From App Store Or Google Play</TitleComponent>
+                            <TitleComponent type='h4' className={clsx(location.pathname === '/homepage2' ? 'text-black' : 'text-white')}>Install Our App</TitleComponent>
+                            <TitleComponent size="large-bold" className={clsx("2xl:mt-10 mt-5 mb-7", location.pathname === '/homepage2' ? 'text-bodyColor' : 'text-white opacity-70')}>From App Store Or Google Play</TitleComponent>
                             <div className="flex gap-x-6 items-center">
                                 <Link to="/">
                                     <img className="duration-500 hover:-translate-y-2.5" src={playStore} alt="" />
@@ -69,10 +72,10 @@ const Footer = () => {
                         </div>
                     </div>
                 </div>
-                <img className={`absolute left-8 2xl:bottom-24 bottom-9 hidden ${location.pathname === "/homepage2" ? "" : "lg:block"}`} src={footerShape1} alt="" />
-                <img className={`absolute 2xl:top-28 2xl:right-24 lg:top-11 lg:right-11 2xl:max-w-full max-w-[60%] hidden ${location.pathname === "/homepage2" ? "" : "lg:block"}`} src={footerShape2} alt="" />
-                <img className={`absolute 2xl:bottom-16 2xl:right-[477px] bottom-48 right-48 hidden ${location.pathname === "/homepage2" ? "" : "lg:block"}`} src={footerShape3} alt="" />
-                <img className={`absolute xl:-top-20 xl:-left-10 lg:-top-16 md:-top-8 sm:-top-6 -top-5 hidden ${location.pathname === "/homepage2" ? "lg:block" : ""}`} src={footerShape4} alt="" />
+                <img className={clsx("absolute left-8 2xl:bottom-24 bottom-9 hidden", location.pathname === "/homepage2" ? "" : "lg:block")} src={footerShape1} alt="" />
+                <img className={clsx("absolute 2xl:top-28 2xl:right-24 lg:top-11 lg:right-11 2xl:max-w-full max-w-[60%] hidden", location.pathname === "/homepage2" ? "" : "lg:block")} src={footerShape2} alt="" />
+                <img className={clsx("absolute 2xl:bottom-16 2xl:right-[477px] bottom-48 right-48 hidden", location.pathname === "/homepage2" ? "" : "lg:block")} src={footerShape3} alt="" />
+                <img className={clsx("absolute xl:-top-20 xl:-left-10 lg:-top-16 md:-top-8 sm:-top-6 -top-5 hidden", location.pathname === "/homepage2" ? "lg:block" : "")} src={footerShape4} alt="" />
             </footer>
 
             <section className="relative pt-9 py-4 md:py-4 bg-primary">

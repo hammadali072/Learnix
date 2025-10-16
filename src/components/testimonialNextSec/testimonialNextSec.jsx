@@ -30,7 +30,7 @@ const TestimonialNextSec = () => {
                             <ThemeButton variant="solid" theme="primary" text="Contact Us" onClick={handleClick2} />
                         </div>
                     </div>
-                    <img className="absolute w-full h-full top-0 left-0 xl:block hidden" src={testimonialNextImg} alt="" />
+                    <img className="absolute size-full top-0 left-0 xl:block hidden" src={testimonialNextImg} alt="" />
                 </div>
             </div>
         </section>

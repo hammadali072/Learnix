@@ -65,7 +65,7 @@ const AboutSec = () => {
                             <ThemeButton variant="split" theme="secondary" text="Learn More" onClick={handleClick} />
                             <div className="flex items-center gap-x-5">
                                 <Link to="/">
-                                    <img className="w-16 h-16 rounded-full" src={profile6} alt="Profile" />
+                                    <img className="size-16 rounded-full" src={profile6} alt="Profile" />
                                 </Link>
                                 <div>
                                     <TitleComponent size='extra-large-medium' className='text-black'>Jason S. Ellis</TitleComponent>

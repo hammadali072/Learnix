@@ -80,10 +80,10 @@ const Footer2 = () => {
                     <div className="lg:col-span-1 md:col-span-2 col-span-4">
                         <TitleComponent type='h4' className='text-whiteShade'>Subscribe Newsletter:</TitleComponent>
                         <form className="flex flex-col 2xl:gap-y-5 2xl:mt-10 gap-y-3 mt-5">
-                            <ThemeInput type={"email"}
-                                name={"email"}
-                                id={"email"}
-                                placeholder={"Enter your Email"}
+                            <ThemeInput type="email"
+                                name="email"
+                                id="email"
+                                placeholder="Enter your Email"
                                 required={true}
                                 icon={EnvelopeSimple}
                             />
